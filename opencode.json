@@ -4,7 +4,6 @@
   "plugin": ["ecc-universal"],
   "provider": {
     "ollama": {
-      "npm": "@ai-sdk/openai-compatible",
       "name": "Ollama (local)",
       "options": {
         "baseURL": "http://localhost:11434/v1",
@@ -23,6 +22,7 @@
       }
     }
   },
-  "model": "ollama/qwen3.5:9b"
+  "model": "ollama/qwen3.5:9b",
+  "lsp": true,
 }
 
